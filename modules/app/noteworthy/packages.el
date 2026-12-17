@@ -28,7 +28,7 @@
 ;; files, so test/ and the bridge-ref/conformance/docs trees stay out.
 (package! emacs-collab
   :recipe (:host github :repo "R0K0R/emacs-collab.el" :files ("*.el"))
-  :pin "5fbd0820c67dd66ae7e1c79947a1e798c714c836")
+  :pin "324226a3fd2cbadc0bf7ef828cbbdd8fc6d431ec")
 
 (package! syncworthy-workspace
   :recipe (:host github :repo "R0K0R/syncworthy-workspace" :files ("*.el"))
@@ -40,7 +40,7 @@
 
 (package! overleaf-workspace
   :recipe (:host github :repo "R0K0R/overleaf-workspace" :files ("*.el"))
-  :pin "e199edd0627bf59a9f606de586b637a38b9d99b3")
+  :pin "af12653235ec62e7f9e00aad467e6f6ec712bc3c")
 
 (package! texlyre-workspace
   :recipe (:host github :repo "R0K0R/TeXlyre-workspace" :files ("*.el"))

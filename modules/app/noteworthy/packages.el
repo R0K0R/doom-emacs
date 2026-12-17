@@ -18,7 +18,7 @@
   ;; Lisp and info files, which would leave the shipped snippets/ behind.
   :recipe (:type git :host github :repo "R0K0R/noteworthy.el"
            :files (:defaults "snippets"))
-  :pin "39815811cf7631048cff7c79ca381324faaa66b9")
+  :pin "b39301c15b7b2fcda930232fb9894d1c7f758ec2")
 
 ;; The emacs-collab stack (replaces the retired noteworthy-collab). Fetched
 ;; from GitHub and pinned, for the same reason as typst-preview and noteworthy
@@ -28,19 +28,19 @@
 ;; files, so test/ and the bridge-ref/conformance/docs trees stay out.
 (package! emacs-collab
   :recipe (:host github :repo "R0K0R/emacs-collab.el" :files ("*.el"))
-  :pin "b21fb6491091c74f2339631eb3430609c6a32fc5")
+  :pin "5fbd0820c67dd66ae7e1c79947a1e798c714c836")
 
 (package! syncworthy-workspace
   :recipe (:host github :repo "R0K0R/syncworthy-workspace" :files ("*.el"))
-  :pin "44517667bc47e1eb687d8ce20e74914e710a87c5")
+  :pin "bca257d5d89cc2c06014c9a86812143b4fe2eb95")
 
 (package! noteworthy-workspace
   :recipe (:host github :repo "R0K0R/noteworthy-workspace" :files ("*.el"))
-  :pin "f55578a7ead2aaebf913d9b09ca99994e984c19a")
+  :pin "b05cd90bc2c1b59b5825e0c776318a398fa9b6be")
 
 (package! overleaf-workspace
   :recipe (:host github :repo "R0K0R/overleaf-workspace" :files ("*.el"))
-  :pin "c6c589c68230f05349ceb69d94ca1423b91522bc")
+  :pin "e199edd0627bf59a9f606de586b637a38b9d99b3")
 
 (package! texlyre-workspace
   :recipe (:host github :repo "R0K0R/TeXlyre-workspace" :files ("*.el"))

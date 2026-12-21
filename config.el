@@ -918,6 +918,9 @@ shr does not know MathML and runs an equation's characters together."
 
 (setq TeX-output-dir "build")
 
+;; XeTeX as the default engine (Korean/Unicode fonts); `C-c C-t C-e' still switches per buffer.
+(setq-default TeX-engine 'xetex)
+
 ;; ==========================================
 ;; 11. KOREAN INPUT SETUP
 ;; ==========================================
